@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Wireframe Layout</title>
+  <!-- arahkan ke folder css -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <!-- HEADER -->
+    <header>
+  <div class="logo">
+    <img src="img/nurul.jpg" alt="Logo" class="logo-img">
+    <div>Yoouna.com</div>
+  </div>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Service</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <h1>Hi Hart, Welcome To Website</h1>
+      <p>Ini adalah website sederhana. Selamat datang!</p>
+      <div class="center-box">G A M B A R / B A N N E R</div>
+    </section>
+
+    <!-- OUR HEADQUARTER -->
+    <section class="headquarter">
+      <h2>Our Headquarter</h2>
+      <div class="hq-row">
+        <div class="hq-item">
+          <div class="hq-circle"></div>
+          <div class="hq-label">Jakarta</div>
+        </div>
+        <div class="hq-item">
+          <div class="hq-circle"></div>
+          <div class="hq-label">Bandung</div>
+        </div>
+        <div class="hq-item">
+          <div class="hq-circle"></div>
+          <div class="hq-label">Semarang</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MESSAGE US -->
+    <section class="message-section">
+      <div class="form-card">
+        <h3>Message Us</h3>
+        <form id="contactForm">
+          <label for="name">Name</label>
+          <input id="name" type="text" placeholder="Nama lengkap" required>
+
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="example@mail.com" required>
+
+          <label for="country">Country</label>
+          <select id="country">
+            <option>Indonesia</option>
+            <option>Malaysia</option>
+            <option>Singapore</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Tulis pesan..."></textarea>
+
+          <button class="btn" type="submit">Submit</button>
+        </form>
+      </div>
+
+      <div class="info-card">
+        <h3>Contact Info</h3>
+        <pre>
+Company Name
+Address: Jl. Contoh No.1, Kota
+Phone  : +62 812-3456-7890
+Open   : Mon - Fri, 08:00 - 17:00
+        </pre>
+      </div>
+    </section>
+
+    <footer>
+      Website by Hart
+    </footer>
+  </div>
+
+  <!-- arahkan ke folder js -->
+  <script src="js/script.js"></script>
+</body>
+</html>
